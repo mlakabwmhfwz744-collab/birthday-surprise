@@ -2,116 +2,94 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#eee8f5">
-<title>هدية عيد ميلادك 💜</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هدية صغيرة لكِ 💜</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
-:root{--purple:#655080;--deep:#49365f;--lav:#c9b8df;--cream:#fbf7ed;--gold:#b99b65;--ink:#4d4358}
+:root{--purple:#7654a5;--deep:#432b68;--cream:#fff8eb;--lav:#eee5fa}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:'Cairo',sans-serif;background:radial-gradient(circle at 15% 12%,#fffdf8 0 2px,transparent 3px),linear-gradient(140deg,#f5f0e8,#e8dff1 52%,#f9f5ec);background-size:38px 38px,auto;overflow-x:hidden}
-.spark{position:fixed;color:#b49a70;opacity:.55;pointer-events:none;font-size:24px;animation:twinkle 4s ease-in-out infinite}
-.s1{top:12%;left:8%}.s2{right:9%;bottom:14%;animation-delay:1.5s}.s3{top:45%;right:4%;animation-delay:2s}
-@keyframes twinkle{50%{transform:translateY(-12px) rotate(25deg);opacity:.9}}
-main{width:min(900px,92%);margin:auto;padding:42px 0 32px;text-align:center}
-.kicker{font-size:11px;letter-spacing:3px;color:#89739d;font-weight:700}
-h1{font-family:'Playfair Display','Cairo',serif;font-size:clamp(38px,8vw,65px);color:var(--deep);margin:12px 0}
-.intro{line-height:2;font-size:15px;margin:0 auto 25px;max-width:560px}
-.panel{background:#fffdf8d9;border:1px solid #d8cbe4;border-radius:30px;padding:28px 20px;box-shadow:0 20px 55px #49365f18;backdrop-filter:blur(9px)}
-.present-scene{height:250px;display:flex;align-items:center;justify-content:center;position:relative}
-.present{position:relative;width:164px;height:150px;margin-top:42px;cursor:pointer;filter:drop-shadow(0 15px 12px #49365f25)}
-.boxbase{position:absolute;bottom:0;left:7px;width:150px;height:105px;border:2px solid #b99b65;border-radius:5px 5px 12px 12px;background:linear-gradient(110deg,#57416f,#80699a)}
-.boxbase:before{content:"";position:absolute;left:59px;top:0;width:28px;height:100%;background:linear-gradient(90deg,#d7c39a,#b99b65)}
-.boxlid{position:absolute;z-index:3;top:13px;left:0;width:164px;height:38px;border:2px solid #c5ab78;border-radius:7px;background:linear-gradient(110deg,#6a5484,#9580ad);transform-origin:12% 100%;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
-.boxlid:after{content:"";position:absolute;left:66px;top:0;width:28px;height:34px;background:linear-gradient(90deg,#e0cda4,#b99b65)}
-.ribbon{position:absolute;z-index:4;top:-20px;left:57px;width:50px;height:36px;transition:.8s}
-.ribbon:before,.ribbon:after{content:"";position:absolute;width:30px;height:24px;border:7px solid #c5ab78;border-radius:80% 20% 80% 20%;transform:rotate(25deg)}
-.ribbon:after{left:19px;transform:scaleX(-1) rotate(25deg)}
-.present.open .boxlid{transform:translate(-4px,-45px) rotate(-26deg)}
-.present.open .ribbon{transform:translateY(-44px) rotate(-15deg)}
-.btn{border:0;border-radius:999px;padding:13px 27px;background:var(--deep);color:white;font:700 15px 'Cairo',sans-serif;cursor:pointer;box-shadow:0 7px 18px #49365f30;transition:.2s}
-.btn:hover{background:#705b8a;transform:translateY(-2px)}
-.music{display:inline-flex;align-items:center;gap:8px;margin:15px 0 0;border:1px solid #d4c5e1;background:#f7f1fb;color:#5e4b76;border-radius:999px;padding:9px 16px;font:600 13px 'Cairo',sans-serif;cursor:pointer}
-.music:active{transform:scale(.98)}
-.hidden{display:none!important}
-.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:22px}
-.gift{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:180px;padding:19px 12px;text-decoration:none;color:var(--ink);background:linear-gradient(145deg,#fffdf8,#f3edf8);border:1px solid #ddd1e7;border-radius:22px;transition:.25s}
-.gift:hover{transform:translateY(-5px);box-shadow:0 13px 28px #49365f1c;border-color:#b99b65}
-.emoji{font-size:42px;margin-bottom:8px}
-.gift strong{font-size:17px;color:var(--deep)}
-.gift small{font-size:12px;color:#897e91;margin-top:5px}
-.tap{font-size:11px;color:#9b8052;margin-top:11px}
-.message{line-height:2;margin:24px auto 0;font-size:14px}
-.sign{font-family:'Playfair Display','Cairo',serif;color:#8c7047;font-size:21px;margin-top:12px}
-footer{font-size:10px;color:#988ca1;margin-top:24px;letter-spacing:2px}
-@media(max-width:560px){main{padding-top:30px}.panel{padding:22px 13px}.gifts{grid-template-columns:1fr}.gift{min-height:145px}.present-scene{height:225px}}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:var(--deep);background:radial-gradient(circle at 20% 10%,#fffaf0 0 12%,transparent 32%),linear-gradient(145deg,#e9def8,#fff7e9 58%,#d9c8ef);display:flex;justify-content:center;align-items:center;padding:24px;overflow-x:hidden}
+main{width:min(680px,100%);text-align:center}
+h1{font-size:clamp(27px,5vw,42px);margin:12px 0;color:#563a7e}
+.sub{font-size:16px;line-height:1.8;color:#79658f}
+.gift-area{margin:26px auto 18px;min-height:210px;display:grid;place-items:center}
+.gift{position:relative;width:150px;height:120px;cursor:pointer;border:0;background:none;filter:drop-shadow(0 12px 12px #54346a2b);transition:transform .3s}
+.gift:hover{transform:translateY(-5px)}
+.box{position:absolute;bottom:0;left:10px;width:130px;height:82px;border-radius:8px 8px 15px 15px;background:linear-gradient(135deg,#9b7bc3,#6d4b9b);border:3px solid #5c3d85}
+.box:before{content:"";position:absolute;left:52px;top:0;width:20px;height:100%;background:#f6e5b7}
+.lid{position:absolute;left:2px;top:28px;width:146px;height:27px;border-radius:8px;background:linear-gradient(135deg,#b69bd8,#7958a5);border:3px solid #5c3d85;transform-origin:left center;transition:transform .8s ease,top .8s ease;z-index:2}
+.lid:before{content:"";position:absolute;left:60px;top:0;width:20px;height:100%;background:#f6e5b7}
+.bow{position:absolute;top:0;left:54px;width:42px;height:28px;border:8px solid #f5e2b1;border-radius:50% 50% 8px 50%;transform:rotate(-15deg);z-index:3}
+.bow:after{content:"";position:absolute;left:17px;top:-7px;width:42px;height:28px;border:8px solid #f5e2b1;border-radius:50% 50% 50% 8px;transform:rotate(35deg)}
+.gift.open .lid{transform:rotate(-28deg) translate(-12px,-38px)}
+.gift.open .bow{transform:translate(-12px,-35px) rotate(-25deg)}
+button.action{border:0;border-radius:30px;background:#6d4b9b;color:white;padding:13px 24px;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px #6d4b9b38}
+button.action:active{transform:scale(.98)}
+.gifts{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:28px 0 8px;animation:rise .8s ease}
+.gifts.show{display:grid}
+.card{display:block;text-decoration:none;color:#563a7e;background:#fffaf0eF;border:1px solid #d8c6eb;border-radius:20px;padding:22px 12px;box-shadow:0 8px 22px #5a3d7620;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.emoji{font-size:35px;display:block;margin-bottom:8px}
+.card strong{font-size:17px}
+.card small{display:block;margin-top:7px;color:#8b789d}
+.note{margin-top:20px;font-size:13px;color:#8b789d}
+.music{margin-top:18px;background:#fffaf0aa;border:1px solid #d8c6eb;color:#604582;border-radius:22px;padding:10px 15px;cursor:pointer;font-size:14px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.gifts{grid-template-columns:1fr}.card{padding:17px}}
 </style>
 </head>
 <body>
-<div class="spark s1">✧</div><div class="spark s2">✦</div><div class="spark s3">✧</div>
 <main>
-  <div class="kicker">A LITTLE SURPRISE, MADE WITH LOVE</div>
-  <h1>إلك مفاجأة يا أحلى أخت 💜</h1>
-  <p class="intro">خبّيتلك كم هدية صغيرة بمكان واحد…<br>اضغطي على الزر وافتحي صندوق مفاجآتك 🤍</p>
-  <section class="panel">
-    <div id="scene" class="present-scene">
-      <div id="present" class="present" aria-label="صندوق هدية بنفسجي">
-        <div class="ribbon"></div><div class="boxlid"></div><div class="boxbase"></div>
-      </div>
-    </div>
-    <button id="openBtn" class="btn" type="button" onclick="openPresent()">افتحي الهدية 🎁</button>
-    <div><button id="musicBtn" class="music" type="button" onclick="toggleMusic()">♫ <span id="musicLabel">شغّلي موسيقى عيد الميلاد</span></button></div>
-    <div id="contents" class="hidden">
-      <div class="kicker">YOUR BIRTHDAY SURPRISES</div>
-      <h2 style="font-family:'Playfair Display','Cairo',serif;color:#49365f;margin:10px 0 4px">مفاجآتك الحلوة ♡</h2>
-      <p style="font-size:13px;color:#897e91;margin:0">افتحي كل هدية لحالها واستمتعي فيها</p>
-      <div class="gifts">
-        <a class="gift" href="https://www.bubbbly.com/banh-mi/NONWQxBRZFOs" target="_blank" rel="noopener"><span class="emoji">🥐</span><strong>فطور إلك</strong><small>صباحك حلو من أوله</small><span class="tap">افتحي الهدية ↗</span></a>
-        <a class="gift" href="https://anudigital.shop/gift/zz7bdyxnd9" target="_blank" rel="noopener"><span class="emoji">💐</span><strong>بوكيه ورد</strong><small>لأنك بتستاهلي الورد كله</small><span class="tap">افتحي الهدية ↗</span></a>
-        <a class="gift" href="https://sherryuser.github.io/cake-blow/" target="_blank" rel="noopener"><span class="emoji">🎂</span><strong>كعكة عيد ميلادك</strong><small>تمنّي أمنية حلوة</small><span class="tap">افتحي الهدية ↗</span></a>
-        <a class="gift" href="https://www.bubbbly.com/peel-off-card/2xSSy8Jy3QPm" target="_blank" rel="noopener"><span class="emoji">💌</span><strong>آخر مفاجأة… كرت إلك</strong><small>كلمات صغيرة من القلب</small><span class="tap">افتحي الهدية ↗</span></a>
-      </div>
-      <p class="message">بتمنالك سنة مليانة فرح وراحة بال وضحكات ما تخلص.<br>الله يخليلي ياكِ وما يحرمني منكِ 🤍</p>
-      <div class="sign">بحبك كتير ♡</div>
-    </div>
+  <div style="font-size:30px">✦ ✧ 💜 ✧ ✦</div>
+  <h1>في هدية صغيرة إلكِ</h1>
+  <p class="sub">افتحيها واكتشفي المفاجآت وحدة ورا الثانية…<br>كلها معمولة بمحبة إلكِ.</p>
+  <div class="gift-area">
+    <button class="gift" id="gift" aria-label="افتحي الهدية" onclick="openGift()">
+      <span class="bow"></span><span class="lid"></span><span class="box"></span>
+    </button>
+  </div>
+  <button class="action" id="openBtn" onclick="openGift()">افتحي هديتكِ 🎁</button>
+  <section class="gifts" id="gifts">
+    <a class="card" href="https://www.bubbbly.com/banh-mi/NONWQxBRZFOs" target="_blank" rel="noopener"><span class="emoji">🥐</span><strong>فطوركِ</strong><small>بداية حلوة ليومك</small></a>
+    <a class="card" href="https://anudigital.shop/gift/zz7bdyxnd9" target="_blank" rel="noopener"><span class="emoji">💐</span><strong>باقة ورد</strong><small>لأنكِ بتستاهلي الورد</small></a>
+    <a class="card" href="https://sherryuser.github.io/cake-blow/" target="_blank" rel="noopener"><span class="emoji">🎂</span><strong>كعكتكِ</strong><small>لا تنسي تطفي الشمعة</small></a>
+    <a class="card" href="https://www.bubbbly.com/peel-off-card/2xSSy8Jy3QPm" target="_blank" rel="noopener"><span class="emoji">💌</span><strong>كرت المعايدة</strong><small>آخر مفاجأة، من القلب</small></a>
   </section>
-  <footer>MADE WITH LOVE · JUST FOR YOU</footer>
+  <button class="music" id="musicBtn" onclick="toggleMusic()">♫ تشغيل موسيقى البيانو</button>
+  <p class="note">كل عام وإنتِ بخير، وأيامك كلها فرح وحب 💜</p>
 </main>
 <script>
-let audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
-const melody=[523.25,587.33,659.25,523.25,523.25,587.33,659.25,523.25,659.25,698.46,783.99,659.25,698.46,783.99,783.99,880,783.99,698.46,659.25,523.25,587.33,392,523.25];
-function playNote(freq,duration){
- if(!audioCtx)return;
- const now=audioCtx.currentTime;
- const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
- const shimmer=audioCtx.createOscillator(), shimmerGain=audioCtx.createGain();
- osc.type='sine';osc.frequency.value=freq;
- shimmer.type='sine';shimmer.frequency.value=freq*2;
- gain.gain.setValueAtTime(0.0001,now);gain.gain.exponentialRampToValueAtTime(0.075,now+.035);gain.gain.exponentialRampToValueAtTime(0.0001,now+duration);
- shimmerGain.gain.setValueAtTime(0.0001,now);shimmerGain.gain.exponentialRampToValueAtTime(0.012,now+.04);shimmerGain.gain.exponentialRampToValueAtTime(0.0001,now+duration*.7);
- osc.connect(gain);gain.connect(audioCtx.destination);shimmer.connect(shimmerGain);shimmerGain.connect(audioCtx.destination);
- osc.start(now);shimmer.start(now);osc.stop(now+duration+.03);shimmer.stop(now+duration+.03);
+let audioCtx=null, playing=false, timer=null, noteIndex=0;
+const melody=[659.25,783.99,880,783.99,659.25,587.33,523.25,587.33,659.25,783.99,659.25,587.33,523.25,440,523.25,587.33,659.25,587.33,523.25,493.88,523.25,587.33,659.25,783.99];
+function pianoNote(freq,when,duration){
+  const master=audioCtx.createGain(); master.gain.setValueAtTime(0.0001,when); master.gain.exponentialRampToValueAtTime(0.17,when+0.012); master.gain.exponentialRampToValueAtTime(0.0001,when+duration); master.connect(audioCtx.destination);
+  // Layered, quickly-decaying harmonics give a soft piano-like pluck.
+  [[1,1],[2,0.24],[3,0.09],[4,0.035]].forEach(([harm,level])=>{
+    const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+    osc.type='triangle'; osc.frequency.setValueAtTime(freq*harm,when);
+    gain.gain.setValueAtTime(level,when); gain.gain.exponentialRampToValueAtTime(0.0001,when+duration*(harm===1?0.92:0.48));
+    osc.connect(gain); gain.connect(master); osc.start(when); osc.stop(when+duration+0.03);
+  });
 }
-function toggleMusic(){
- const label=document.getElementById('musicLabel');
- if(!musicOn){
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC){label.textContent='الموسيقى غير مدعومة بهذا المتصفح';return}
-  audioCtx=audioCtx||new AC();audioCtx.resume();musicOn=true;
-  label.textContent='إيقاف الموسيقى ♪';
-  playNote(melody[noteIndex++%melody.length],.48);
-  musicTimer=setInterval(()=>{if(musicOn){playNote(melody[noteIndex%melody.length],.48);noteIndex++}},560);
- }else{
-  musicOn=false;clearInterval(musicTimer);label.textContent='شغّلي موسيقى عيد الميلاد';
- }
+function schedule(){
+  if(!playing)return;
+  const now=audioCtx.currentTime;
+  for(let i=0;i<4;i++){const idx=(noteIndex+i)%melody.length;pianoNote(melody[idx],now+i*0.38,1.45);}
+  noteIndex=(noteIndex+4)%melody.length;
+  timer=setTimeout(schedule,1450);
 }
-function openPresent(){
- document.getElementById('present').classList.add('open');
- document.getElementById('openBtn').classList.add('hidden');
- setTimeout(()=>{
-  document.getElementById('scene').classList.add('hidden');
-  document.getElementById('contents').classList.remove('hidden');
- },720);
+async function toggleMusic(){
+  const btn=document.getElementById('musicBtn');
+  if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended')await audioCtx.resume();
+  playing=!playing;
+  if(playing){btn.textContent='Ⅱ إيقاف موسيقى البيانو';schedule();}
+  else{clearTimeout(timer);btn.textContent='♫ تشغيل موسيقى البيانو';}
+}
+function openGift(){
+  document.getElementById('gift').classList.add('open');
+  document.getElementById('gifts').classList.add('show');
+  document.getElementById('openBtn').style.display='none';
+  document.getElementById('musicBtn').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 </script>
 </body>
